@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-06 00:22:37",
+    "date": "2026-12-07 00:17:56",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -242890,6 +242890,22 @@
             "rif": 1
         },
         "EP1018-NPEB01977_00-SHADOWOFMORDOR01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4040-NPEB01054_00-DOWNLOAD10000009": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4181-NPEB00349_00-PFUNKYLABR000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4181-NPEB00349_00-PFUNKYLABR000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4331-NPEB00596_00-GAMELICENSE00001": {
             "pkg": 1,
             "rif": 1
         },

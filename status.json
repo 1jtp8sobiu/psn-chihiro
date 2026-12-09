@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-07 00:17:56",
+    "date": "2026-12-09 01:16:41",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -242908,6 +242908,14 @@
         "EP4331-NPEB00596_00-GAMELICENSE00001": {
             "pkg": 1,
             "rif": 1
+        },
+        "EP0001-NPEB01981_00-FARCRYPS30000000": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "EP0006-BLES01894_00-NFSRMICROPACK008": {
+            "pkg": 1,
+            "rif": 0
         },
         "UP9000-PCSA00099_00-TEARAWAY00000000": {
             "pkg": 0,

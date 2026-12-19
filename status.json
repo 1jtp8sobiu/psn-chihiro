@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-19 16:58:36",
+    "date": "2026-12-19 18:01:31",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -242946,6 +242946,18 @@
             "rif": 1
         },
         "EP9000-BCES00098_00-BQC1POL0022COMDY": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0024HOROR": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1GBR0032AUSFB": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0035ROCK2": {
             "pkg": 1,
             "rif": 1
         },

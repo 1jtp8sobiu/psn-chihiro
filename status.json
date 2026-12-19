@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-17 16:54:46",
+    "date": "2026-12-19 14:59:45",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -22791,7 +22791,7 @@
         },
         "EP4181-NPEB00349_00-FUNKYLABRATKEYEU": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP4235-NPEB02025_00-MONTEZUMA4LIC00E": {
             "pkg": 1,
@@ -68531,7 +68531,7 @@
         },
         "EP0001-NPEB01979_00-ACBFDLCSPSA00001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP0001-NPEB01982_00-FC4GAMEPS3000001": {
             "pkg": 1,
@@ -208659,7 +208659,7 @@
         },
         "EP1001-BLES01147_00-DUKENUKEMDLC0002": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP1026-NPEB00514_00-AHDPS3UNLOCK0000": {
             "pkg": 1,
@@ -238979,15 +238979,15 @@
         },
         "EP0082-NPEB00254_00-INFINITYEXSTAGE2": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP0082-NPEB00254_00-INFINITYEXSTAGE1": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP0082-NPEB00254_00-INFINITYEXSTAGE3": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP0082-NPEB00635_00-00EADXADDSTAGE05": {
             "pkg": 1,
@@ -242827,11 +242827,11 @@
         },
         "EP9000-BCES00795_00-REVERSEDISCGOLF0": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP9000-BCES00795_00-INVASIONUNLOCK00": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP9000-NPEG00054_00-INVIZTCG000PL000": {
             "pkg": 1,
@@ -242922,6 +242922,26 @@
             "rif": 1
         },
         "EP9000-NPEO00139_00-TMOTORSTOR000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP1001-NPEB02413_00-MAFIAIIPSNGAME04": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP1002-NPEB00031_00-REDBARONLICENSE1": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4133-NPEB01100_00-GOTFEDIGIT000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0016SCIFI": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0018NTGEO": {
             "pkg": 1,
             "rif": 1
         },
@@ -248310,10 +248330,6 @@
             "rif": 1
         },
         "EP0101-NPEB02448_00-PES2018000000000": {
-            "pkg": 0,
-            "rif": 1
-        },
-        "EP1001-NPEB02413_00-MAFIAIIPSNGAME04": {
             "pkg": 0,
             "rif": 1
         },

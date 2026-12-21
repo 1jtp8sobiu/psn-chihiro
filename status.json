@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-19 18:01:31",
+    "date": "2026-12-21 01:21:52",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -161931,7 +161931,7 @@
         },
         "UP1024-PCSE00085_00-UAZEROESCA000007": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00240_00-UAMURAMASA000009": {
             "pkg": 1,
@@ -208283,39 +208283,39 @@
         },
         "UP1024-PCSE00085_00-UAZEROESCA000009": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000004": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000011": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000003": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000005": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000006": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000002": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00085_00-UAZEROESCA000008": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP1024-PCSE00240_00-UAMURAMASA000004": {
             "pkg": 1,
@@ -238435,11 +238435,11 @@
         },
         "UP0101-BLUS30847_00-MGS2THEME0000001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0101-BLUS30847_00-MGS3THEME0000001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0101-BLUS30847_00-AVAMGS3EVA000000": {
             "pkg": 1,
@@ -238627,11 +238627,11 @@
         },
         "EP4129-NPEB00196_00-AVAQUAPANI000002": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP4129-NPEB00196_00-AVAQUAPANI000001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP4312-NPEB00474_00-AVSMOBILET000329": {
             "pkg": 1,
@@ -242958,6 +242958,162 @@
             "rif": 1
         },
         "EP9000-BCES00098_00-BQC1POL0035ROCK2": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000008": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000004": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000003": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000007": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEB01427_00-AVCASTLEOF000006": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP0177-NPEP00116_00-TRENEGADEO000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4129-NPEB00196_00-AVAQUAPANI000003": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP4364-NPEP00163_00-TNIKOMAKIT000004": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0034EUSPT": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0031NGPRE": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0060NGKID": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00098_00-BQC1POL0025NGSEA": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00195_00-BQC1POL0064CELEB": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00195_00-BQC1POL0063FOOTB": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-BCES00195_00-BQC1POL006100SQZ": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "EP9000-NPEO00076_00-TSINGSTARD000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00085_00-UAZEROESCA000010": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000009": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000017": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000019": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000011": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000014": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000015": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000012": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000018": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000020": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000016": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000010": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000013": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000008": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-COMICMICKEYTHEME": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0009-NPUP00029_00-ACROSSTHELAKET01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0009-NPUP00029_00-BACONDYNAMICTH01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0009-NPUP00029_00-BILLOWINGCLOUD01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0009-NPUP00029_00-APOCALYPSETHEM01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0009-NPUP00029_00-ARTNMOTIONKITE01": {
             "pkg": 1,
             "rif": 1
         },

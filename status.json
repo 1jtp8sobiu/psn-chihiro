@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-21 01:21:52",
+    "date": "2026-12-22 08:40:07",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -2567,7 +2567,7 @@
         },
         "UP0001-BLUS30836_00-AVARAYORAYMAN000": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0001-BLUS30836_00-AVARAYORBABYDRAG": {
             "pkg": 1,
@@ -162071,7 +162071,7 @@
         },
         "US0044-NPUB31700_00-UACAPABILT000011": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0700-NPUB31420_00-ACECOMBATINF00B1": {
             "pkg": 1,
@@ -243117,6 +243117,298 @@
             "pkg": 1,
             "rif": 1
         },
+        "UP0001-BLUS30836_00-AVARAYOTEENSYWIZ": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORHUNTER00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORRAYHAIRC": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOFAKIR0000": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOMRDARK000": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOBASICSOLD": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOBETILLA00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOPIRAHNA00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORMAMA0000": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORREDLUM00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORFLY00000": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORLIVIDSTO": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORPSYCYCLP": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYOMOSKITO00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS30836_00-AVARAYORTEENSYKI": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS31191_00-UASOUTHPAR000006": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS31191_00-UASOUTHPAR000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS31191_00-UASOUTHPAR000004": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS31191_00-UASOUTHPAR000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0001-BLUS31191_00-UASOUTHPAR000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0101-NPUB30123_00-RKTHEME000000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0101-NPUB30123_00-RKTHEME000000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP0177-NPUB31840_00-OSLPS3THEME00000": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1018-NPUP10029_00-TDARKKNIGHT00001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000007": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000004": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000003": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000006": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-PCSE00359_00-UAMINDZERO000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-BLUS30457_00-AVATRONEVOABRAXA": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-BLUS30457_00-AVATRONEVOTRON00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-BLUS30457_00-AVATRONEVOANON00": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-BLUS30457_00-AVATRONEVOQUORRA": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-BLUS30457_00-AVATRONEVOGIBSON": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-ALICEINWONDERPS3": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-TINKERBELLLOST02": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-DISNEYPIXARUPPS3": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-SURROGATESPS3001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-TOYSTORY3THEME01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-PHINEASFERBDYNTH": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-PHINEASFERBPS301": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1082-NPUP10002_00-NIGHTMAREB4XMASC": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2017-NPUB30534_00-SCENEITLICENSE01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4051-NPUB90396_00-SHATTERDYNMTHEME": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-BCUS98245_00-UALITTLEBI000047": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-NPUA80797_00-PS3THEME00000003": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-NPUA80797_00-PS3THEME00000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-NPUA80797_00-PS3THEME00000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0001-NPUP00035_00-CLASHOFTHETITN01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0001-NPUP00080_00-HOBBITDYNAMCTH01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0001-NPUP00081_00-DARKNIGHTRISTH01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0003-NPUP00006_00-THEGODFATHERTHME": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0003-NPUP00009_00-BENJAMINBUTTON01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0003-NPUP00058_00-JACKASSDYNAMICT1": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0010-NPUP00014_00-ICEAGETHEME00001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0010-NPUP00027_00-PERCYJACKSONTHEM": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0013-NPUP00083_00-SOUTHPARKTOWEL01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0018-NPUP00018_00-BATTLESTARGALACT": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0029-NPUP00087_00-KORRASTATICTHM01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0043-NPUP00086_00-LUNARRISING00001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-TCAPABILTH000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000003": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000004": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000006": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000007": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000008": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000009": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-UACAPABILT000010": {
+            "pkg": 1,
+            "rif": 1
+        },
         "UP9000-PCSA00099_00-TEARAWAY00000000": {
             "pkg": 0,
             "rif": 1
@@ -248622,14 +248914,6 @@
             "rif": 1
         },
         "UP9000-NPUA70208_00-UFGLBPKARTING001": {
-            "pkg": 0,
-            "rif": 1
-        },
-        "US0003-NPUP00006_00-THEGODFATHERTHME": {
-            "pkg": 0,
-            "rif": 1
-        },
-        "US0010-NPUP00014_00-ICEAGETHEME00001": {
             "pkg": 0,
             "rif": 1
         },

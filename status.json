@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-22 08:40:07",
+    "date": "2026-12-23 01:45:55",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -243406,6 +243406,22 @@
             "rif": 1
         },
         "US0044-NPUB31700_00-UACAPABILT000010": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-TCAPABILT0AOTEY1": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-TCAPABILTH0AOT01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-TCAPABILTH0AOT02": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "US0044-NPUB31700_00-TCAPABILTH0AOT03": {
             "pkg": 1,
             "rif": 1
         },

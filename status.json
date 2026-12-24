@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-23 01:45:55",
+    "date": "2026-12-24 01:57:38",
     "id": {
         "EP0001-BLES00909_00-AVASSASSIN000006": {
             "pkg": 1,
@@ -6159,7 +6159,7 @@
         },
         "UP4478-NPUB31659_00-UAERTEMYAZ000149": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP4501-PCSE00540_00-UAAQUAKITT000001": {
             "pkg": 1,
@@ -49007,11 +49007,11 @@
         },
         "UP0177-NPUB31488_00-PJDF2DLC04NER195": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0177-NPUB31488_00-PJDF2DLC04SAK197": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP0177-NPUB31488_00-PJDF2DLC07TET242": {
             "pkg": 1,
@@ -164891,7 +164891,7 @@
         },
         "UP9000-NPUA80191_00-QOREISSUE0242009": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "UP4008-NPUB31452_00-WRC4USA000000000": {
             "pkg": 1,
@@ -175595,7 +175595,7 @@
         },
         "UP9000-NPUA70098_00-DFLOWERUNLOCK001": {
             "pkg": 1,
-            "rif": 0
+            "rif": 1
         },
         "EP1010-BLES00262_00-SWTFUDLCEU000001": {
             "pkg": 1,
@@ -243422,6 +243422,294 @@
             "rif": 1
         },
         "US0044-NPUB31700_00-TCAPABILTH0AOT03": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "JP0177-PCSG00224_00-CONTENT000000605": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000608": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000603": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000601": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000606": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000604": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000607": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "JP0177-PCSG00224_00-CONTENT000000602": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UP0102-NPUB30769_00-UACAPCOMAR000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP1024-NPUB30733_00-UABITTRIPP000027": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000024": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000091": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000166": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000245": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000246": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000265": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUB31588_00-UAPOPULUSN000044": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUH10192_00-UAPOPULUSPIRATEA": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2099-NPUH10192_00-UANONGAMEA000056": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2131-NPUB31571_00-UADISRUPTI000002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2131-NPUB31571_00-UADISRUPTI000007": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2131-NPUB31571_00-UADISRUPTI000137": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2131-PCSE00625_00-DPHAWAIIANSUN15V": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UP2134-NPUB31559_00-UATANTRUMD000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2134-NPUB31559_00-UATANTRUMD000001": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000027": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000032": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000036": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000038": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000039": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000040": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000041": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2147-NPUB31606_00-UAKONSOLEK000005": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2166-NPUB31639_00-UANIKOMAKI000040": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2166-NPUB31639_00-UANIKOMAKI000034": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2166-NPUB31639_00-UANIKOMAKI000036": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP2166-NPUB31639_00-UANIKOMAKI000006": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-2014102021580021": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-2015040818390002": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-UAERTEMYAZ000009": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-UAERTEMYAZ000056": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-UAERTEMYAZ000082": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-UAERTEMYAZ000184": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4478-NPUB31659_00-UAERTEMYAZ000202": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000089": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000110": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000137": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000176": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000196": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000208": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000213": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000219": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP4507-NPUB31584_00-UAVIRTUALB000270": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-BCUS98245_00-LBPDLCRARECO0010": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-BCUS98254_00-LBPDLCRARECO0010": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-NPUA80477_00-098167SNDTRACK01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-NPUA80523_00-AVATOKYOJFATCAT0": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UP9000-PCSA00017_00-LBPDLCRARECO0010": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "US0024-NPUP00034_00-SHARKWEEKTHEME01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-DP1MEM1SUCCESS11": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UT0001-NPUP00001_00-DP1MEM1KEYCAT111": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UT0001-NPUP00001_00-DP1MEM1NYANCAT11": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-DP1CLK1LONGBEACH": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-MATERCHALKBOAR01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-DP1CLK1JELLYFISH": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-DP1CLK1HAWAIDIGI": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUP00001_00-DP1MEM1SCUMBAGST": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UT0001-NPUP00001_00-DP1HOL1LANTERNS1": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0001-NPUX00001_00-MATERCHALKBOAR01": {
+            "pkg": 1,
+            "rif": 0
+        },
+        "UT0009-NPUP00029_00-ANIMLFRIENDDOG01": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0027-NPUB31498_00-UANONGAMEC000108": {
+            "pkg": 1,
+            "rif": 1
+        },
+        "UT0027-NPUB31498_00-UANONGAMEC000109": {
             "pkg": 1,
             "rif": 1
         },
